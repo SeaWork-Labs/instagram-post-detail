@@ -1,0 +1,21 @@
+{
+  "method": "GET",
+  "parameters": [
+    {
+      "name": "code_or_url",
+      "in": "query",
+      "required": true,
+      "type": "string",
+      "descriptionZh": "帖子Shortcode或URL",
+      "descriptionEn": "Post shortcode or URL",
+      "example": "DRhvwVLAHAG",
+      "schema": {
+        "type": "string",
+        "description": "帖子Shortcode或URL/Post shortcode or URL",
+        "title": "Code Or Url"
+      }
+    }
+  ],
+  "requestBodyRequired": false,
+  "requestBodySchema": null
+}
